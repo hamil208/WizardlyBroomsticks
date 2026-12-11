@@ -1,0 +1,352 @@
+body {
+	margin: 0;
+	padding: 0;
+	background: white repeat-x;
+	text-align: justify;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #666666;
+}
+*
+{
+  margin: 0 auto 0 auto;
+ text-align:left;}
+
+#header {
+	position:relative;
+	width: 410px; 
+	height:60px;
+	margin-left:-20px;
+	margin-right:0px;
+}
+
+#page
+{
+  margin: 0 auto 0 auto; 
+  display: table; 
+  height: 100%;  
+  position: relative; 
+  overflow: hidden; 
+  background:  white;
+  width: 410px;
+}
+
+
+.title
+{
+position:relative;
+left:23px;
+top:22px;
+text-align:left;
+font-family:Algerian;
+font-size:26.1px;
+font-weight:bold;
+color:#DEBB73;
+}
+
+.subText
+{
+position:relative;
+left:62px;
+top:26px;
+text-align:left;
+font-family:Georgia, "Times New Roman", Times, serif;
+font-size:12px;
+font-weight:bold;
+color:#EEDDB9;
+}
+
+
+.articleTitle
+{
+text-align:left;
+padding-left:9px;
+padding-top:10px;
+padding-bottom:10px;
+color: #6A0020;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:17px;
+font-weight:bold;
+}
+
+.articleContent
+{
+width:auto;
+position:relative;
+padding-left:25px;
+color:#101214;
+text-align:center;
+font-family:Arial, Helvetica, sans-serif;
+line-height:27px;
+}
+.locations {
+    margin-bottom: 50px;
+    font-family: Oswald, sans-serif;
+    font-size: 24px;
+	text-align: center;
+	margin-left: -40px;
+  }
+.paragraph-light {
+	text-align: center;
+    letter-spacing: 0;
+    text-transform: none;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -33px;
+	margin-left: -10px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 28px;
+    display: flex;
+	max-width: 100%;
+  }
+
+.rightLinks
+{
+width: 370px;
+font-size:11px;
+font-weight:bold;
+line-height:21px;
+height:auto;
+margin-right:4px;
+text-align:right;
+float:right;
+color: black;
+}
+
+.rightLinks a:hover
+{
+color:#667765;
+}
+
+.rightLinks .linkTitle
+{
+font-size:12px;
+font-weight:bold;
+margin-top:9px;
+margin-bottom:3px;
+margin-right:1px;
+color:#2B000D;
+}
+
+
+#bar
+{
+	position:relative;
+	width: 392px;
+	height:48px;
+	margin-left:2px;
+	margin-right:10px;
+	background: url("../final project 2/images/header.png");
+}
+
+.menuLink
+{
+	height:37px;
+	width: 62px;
+	text-align:center;
+	float:left;
+	font-family:Geneva, Arial, Helvetica, sans-serif;
+	font-size:10px;
+	font-weight:bold;
+	color:#EAD5A8;
+	padding-top:18px;
+}
+
+.menuLink a
+{
+	color:#EAD5A8;
+}
+
+.menuLink a:hover
+{
+	color:#DEBB73;
+}
+
+
+.menuLink:hover
+{
+	background: url("/images/bar2.png") repeat-x;
+}
+
+a
+{
+text-decoration:none;
+color:#252F33;
+}
+
+#pageContent
+{
+width: 680px;
+height:auto;
+padding-bottom:20px;
+}
+
+#footer {
+text-align:center;
+padding-top:30px;
+font-size:9px;
+font-family:Arial, Helvetica, sans-serif;
+color:#C87002;
+margin:0px;
+}
+
+#footer a
+{
+color:#C87002;
+text-decoration:none;
+font-size:9px;
+}
+.topNaviagationLink
+{
+text-align:center;
+position:relative;
+margin-top:30px;
+font-size:16px;
+margin-left:-30px;
+width:121px;
+height: 35px;
+line-height: 35px;
+float:left;
+color:#000000;
+font-family:"Adobe Garamond Pro Bold", Georgia, "Times New Roman", Times, serif;
+}
+
+
+.topNaviagationLink a
+{
+text-decoration:none;
+color:#000000;
+margin-bottom:0px;
+border-bottom:dashed 1px;
+}
+
+.topNaviagationLink a:hover
+{
+text-align:center;
+color:#FFFFFF;
+display: block;
+width:121px;
+height: 35px;
+line-height: 35px;
+background-image:url("../final project 2/images/tab.png");
+border-bottom:none;
+}
+
+#mainPicture
+{
+clear:both;
+width: 395px;
+height:345px;
+background-color:#160306;
+}
+
+#mainPicture .picture
+{
+position:relative;
+width: 382px;
+height:330px;
+top:10px;
+margin-left:8px;
+margin-right: auto;
+background-image:url("../final project 2/images/wbc_background_image.jpg");
+background-repeat:no-repeat;
+}
+
+#headerTitle
+{
+position:relative;
+text-align:left;
+top:56px;
+left:22px;
+font-size:50px;
+color:#FFFFFF;
+font-family:"Adobe Garamond Pro Bold", Georgia, "Times New Roman", Times, serif;
+}
+
+#headerSubtext
+{
+position:relative;
+text-align:left;
+top:12px;
+left:22px;
+font-size:14px;
+color:#25060B;
+font-family:"Adobe Garamond Pro Bold", Georgia, "Times New Roman", Times, serif;
+}
+
+.contentBox
+{
+margin-top:10px;
+width: 394px;
+height:auto;
+background-color:#160306;
+padding-bottom:20px;
+}
+
+.contentBox .innerBox
+{
+margin-left:10px;
+position:relative;
+width: 378px;
+height:auto;
+top:10px;
+background-image:url("../final project 2/images/contentBack.png");
+background-color:#FFFFFF;
+background-repeat:repeat-x;
+}
+
+h1
+{
+font-size:25px;
+margin-bottom:10px;
+padding-top:18px;
+margin-left:15px;
+margin-top:15px;
+color:#1F1603;
+}
+
+.contentText
+{
+font-size:13px;
+line-height:24px;
+margin-left:13px;
+margin-right:13px;
+}
+a
+{
+color:#C87002;
+text-decoration:none;
+}
+ .reservations-heading-block {
+    height: 349px;
+    color: #fff;
+    text-align: center;
+    background-color: #8d3c24;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 11px;
+    padding: 30px;
+    display: flex;
+  }
+.heading-jumbo {
+    text-transform: none;
+    margin: 0px 0px 10px 0px;
+    font-size: 64px;
+    line-height: 80px;
+  }
+.paragraph-bigger.cc-bigger-light {
+    opacity: .6;
+    font-weight: 800;
+  }
+.reservation-form {
+	font-weight: 700px;
+	color: black;
+	margin-bottom: 20px;
+	font-size: 24px;
+}
+html, body {
+text-align: center;
+}
+p {text-align: left;}
